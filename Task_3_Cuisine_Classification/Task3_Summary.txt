@@ -1,0 +1,27 @@
+
+TASK 3: CUISINE CLASSIFICATION
+
+Objective:
+Predict restaurant cuisine using Machine Learning.
+
+Dataset:
+Zomato Restaurant Dataset
+
+Algorithm:
+Random Forest Classifier
+
+Features:
+1. Average Cost for two
+2. Price range
+3. Aggregate rating
+4. Votes
+
+Target:
+Cuisines
+
+Model Evaluation:
+Accuracy: 9.271870089051859
+
+Conclusion:
+The model was trained to predict cuisine
+categories based on restaurant information.

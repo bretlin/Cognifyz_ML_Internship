@@ -1,0 +1,25 @@
+
+TASK 1: RESTAURANT RATING PREDICTION
+
+Objective:
+Predict restaurant aggregate ratings using machine learning.
+
+Dataset:
+Zomato Restaurant Dataset
+
+Models Used:
+1. Linear Regression
+2. Decision Tree Regressor
+3. Random Forest Regressor
+
+Best Performing Model:
+Random Forest Regressor
+
+Evaluation:
+MAE: 0.244126
+MSE: 0.113391
+R2 Score: 0.633542
+
+Conclusion:
+Random Forest achieved the best performance
+among the three evaluated models.
